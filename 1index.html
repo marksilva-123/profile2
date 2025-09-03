@@ -1,0 +1,140 @@
+<!--
+  Single-file personal profile
+
+  How to modify:
+  - Replace "Your Name" (search for the text) with your real name.
+  - Replace avatar image at `assets/avatar.svg` (or swap the <img> to your photo path).
+  - Update CSS variables in the <style> :root block to change colors (--bg, --text, --accent, etc.).
+  - Edit project cards in the "Selected Work" section; replace images in `assets/`.
+  - Update contact email in the Contact section.
+  - This page intentionally contains no JavaScript. Keep edits to HTML/CSS for maximum compatibility.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mark Silva — Professional Profile</title>
+  <meta name="description" content="Professional profile of Your Name — developer and designer.">
+  
+  <style>
+    /*
+      Style notes:
+      - Change the site colors by editing the CSS variables below in :root.
+        --bg     : page background
+        --text   : main text color
+        --muted  : secondary / muted text
+        --accent : primary accent (buttons, links)
+        --card   : card / panel background
+      - Adjust spacing by editing .wrap padding and section paddings.
+      - For dark mode, add a .dark class on <html> and override variables.
+    */
+   
+    :root{--bg:#7eaecf;--text:#d2dae3;--muted:#5825d0;--accent:#0ea5a9;--card:#f8fafc}
+    *{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:920px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #348ccf}
+    .brand{font-weight:700;letter-spacing:0.3px}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-size:0.95rem}
+    .hero{padding:48px 0}
+    h1{margin:0 0 8px;font-size:1.6rem}
+    .lead{color:var(--muted);max-width:58ch;margin:6px 0 18px}
+    .btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--accent);color:#4754e6;text-decoration:none}
+    .muted{color:var(--muted)}
+    section{padding:28px 0;border-bottom:1px solid #2a7ccd}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{background:var(--card);padding:14px;border-radius:8px}
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:0.9rem}
+    @media (max-width:680px){.wrap{padding:16px}.hero{padding:28px 0}nav a{margin-left:8px}}
+  </style>
+</head>
+<body>
+  
+  <div class="wrap">
+    <header>
+      <div style="display:flex;align-items:center;gap:12px">
+        <!-- Avatar: replace the `src` with your photo (square image recommended) -->
+        <img src="Photo on 8-20-25 at 11.35 AM.jpg" alt="Avatar" width="64" height="64" style="border-radius:12px;flex:0 0 64px;object-fit:cover"/>
+        <div>
+          <!-- Brand: your display name -->
+          <div class="brand">Mark Silva</div>
+          <div class="muted" style="font-size:0.9rem">Developer • Designer • Problem-solver</div>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>I'm Mark Silva</h1>
+        <p class="lead">I’m Mark Silva a passionate software developer with a love for turning creative ideas into reliable, clean code.</p>
+        <p><a class="btn" href="#contact">Get in touch</a></p>
+      </section>
+
+  <!-- About: update this section with a short bio, location, and interests -->
+  <section id="about">
+        <h2>About</h2>
+        <p>A great software developer blends technical expertise—such as mastering programming languages, data structures, algorithms, version control systems like Git, and understanding the full software development lifecycle—with equally vital soft skills like critical thinking, creativity, communication, adaptability, and continuous learning 
+Vocal
+Coding Temple
+MoldStud
+. They approach complex problems methodically and innovatively, breaking them down into manageable parts and crafting efficient, reliable solutions 
+Differenz System
+Baaraku
+. Attention to detail ensures precision and minimizes bugs or vulnerabilities, while strong communication and teamwork foster effective collaboration with designers, managers, and stakeholders 
+Vocal
+Coding Temple
+MoldStud
+. A curious, growth-oriented mindset keeps them updated on evolving technologies, and resilience allows them to persist—and even thrive—in the face of persistent debugging, change requests, and tight deadlines
+Coder Academy
+Talentcrowd
+. Traits like humility and a sense of humor also help maintain balance and sustain collaboration during stressful situations 
+Coder Academy
+. In today’s landscape, AI-powered coding tools like GitHub Copilot and ChatGPT are increasingly transforming how developers work; though they boost productivity, they also introduce challenges like trust, security, and code quality concerns, requiring human oversight and continual skill development 
+IT Pro
++1
+Business Insider
++1
+. Ultimately, the modern developer is not just a coder but a thoughtful creator—one who writes clean, maintainable software, communicates clearly, solves problems creatively, embraces new tools wisely, and continuously adapts to the industry’s rapid evolution..</p>
+        <ul class="muted" style="padding-left:1rem;margin-top:12px">
+          <li>Location: Surallah</li>
+          <li>Availability:Always</li>
+          <li>Interests: In you</li>
+        </ul>
+      </section>
+
+  <!-- Selected Work: duplicate .card blocks to add projects. Replace images in assets/ -->
+  <section id="work">
+        <h2>Selected Work</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="silva.jpeg" alt="Project 1" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3 style="margin-top:0">Computer Programing</h3>
+            <p class="muted">Short summary describing the project, your role, the impact, and tech used.</p>
+          </article>
+          <article class="card">
+            <img src="Unknown-1.jpeg" alt="Project 2" style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3 style="margin-top:0">Webdevelopment</h3>
+            <p class="muted">Short summary describing the project, your role, the impact, and tech used.</p>
+          </article>
+        </div>
+      </section>
+
+  <!-- Contact: set your email and links here -->
+  <section id="contact">
+        <h2>Contact</h2>
+        <p class="muted">Interested in working together? Email me at <a href="mailto:marksilva@hccci.com">marksilva@hccci.com</a> or connect on <a href="#">LinkedIn</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <!-- Footer: update year/name if desired -->
+      &copy; <!-- -->2025 Mark Silva.
+    </footer>
+  </div>
+</body>
+</html>
